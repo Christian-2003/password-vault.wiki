@@ -1,1 +1,0 @@
-<img src="[../img/icon.png](https://github.com/Christian-2003/password-vault/blob/master/docs/img/icon.png)" height="150" align="right">
